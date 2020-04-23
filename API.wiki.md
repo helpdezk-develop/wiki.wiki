@@ -14,4 +14,8 @@ _For the IPT user manual corresponding to version 2.3.2, please go [[here|IPTUse
 
 # Introduction
 ## About the Helpdezk Api
-<Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple).>
+The HelpDEZk API is the primary means for developers to access a collection of resources from HelpDEZk. Apps can read and write to the resources and mirror some of the most popular features available in  such as creating a new ticket, add a ticket note, users information, adding and removing users, viewing reports and dashboards on various usage, and so on using the HelpDEZk API. Depending on your app’s use case, you can choose from our various APIs and implement the features accordingly.
+
+All APIs under the HelpDEZk API are based on REST architecture and are accessed via HTTP at specified URLs. 
+
+With each release, we add additional APIs. For more information on recent and upcoming API updates, visit our releases .
