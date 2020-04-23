@@ -54,7 +54,7 @@
                 "email": "demo@helpdezk.cc",
                 "status": "A",
                 "phone_number": "",
-                "cel_phone": "A",
+                "cel_phone": "239984014872",
                 "company": "Demo Company",
                 "city": "Tampa",
                 "state": "Florida",
