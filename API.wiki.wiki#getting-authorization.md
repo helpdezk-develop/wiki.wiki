@@ -33,7 +33,7 @@
     {
     "result": {
            "success": {
-                   "token": “6sxf6a97be78f652bbfde838fba1f2d811bf3554ba637a",
+                   "token": "5525975961f51a39c0679aa2",
                    "name": "Cláudio Pereira da Silva",
                    "license": 200701006
                      }
