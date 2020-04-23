@@ -33,11 +33,15 @@
     token| Authorization token  | string
     id| User id  | int
     name | User name | string
-    email | user email| string
+    email | User email| string
     Status | Active or Inactive | String
-    Phone Number |  User phone number | string
-    | 
-    license | License (if used)  | string
+    phone_number |  User phone number | string
+    cel_phone| User cell phone | string
+    company | User´s company | string
+    city | City | string
+    state | State | string
+    state_abbr | State abbreviation | string
+    country| Country  | string
 
     Example:
 
