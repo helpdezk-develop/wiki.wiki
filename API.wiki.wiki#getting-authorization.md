@@ -29,6 +29,12 @@
 
   * **Code:** 200 <br />
     **Content:** 
+    Param | Description| Type
+    ------------ | ------------- | --------
+    token| Authorization token  | string
+    name | User name  | string
+    license | License (if used)  | string
+
     ```json
     {
     "result": {
