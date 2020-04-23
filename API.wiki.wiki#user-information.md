@@ -1,0 +1,86 @@
+# Get user information
+
+**/api/user/info**
+----
+  Returns user information.
+
+* **URL**
+
+  http://helpdezk_url/api/user/info
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+    Param | Description| Type
+    ------------ | ------------- | --------
+    token | Authentication token  | string
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+    Param | Description| Type
+    ------------ | ------------- | --------
+    token| Authorization token  | string
+    id| User id  | int
+    name | User name | string
+    email | user email| string
+    Status | Active or Inactive | String
+    Phone Number |  User phone number | string
+    | 
+    license | License (if used)  | string
+
+    Example:
+
+    ```json
+    {
+        "result": {
+            "success": {
+                "id": "1061",
+                "name": "Demo Operator",
+                "email": "demo@helpdezk.cc",
+                "status": "A",
+                "phone_number": "",
+                "cel_phone": "A",
+                "company": "Demo Company",
+                "city": "Tampa",
+                "state": "Florida",
+                "state_abbr": "FL",
+                "country": "United States"
+            }
+        }
+    }
+    ```
+    
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** 
+    ```json5
+    {
+        "result": {
+            "error": "Error message."
+        }
+    }
+    ```
+
+    Example:
+
+    ```json5
+    {
+        "result": {
+            "error": "Invalid token, user not loged."
+        }
+    }
+    ```
+  
