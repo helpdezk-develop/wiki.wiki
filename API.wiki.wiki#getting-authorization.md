@@ -1,4 +1,4 @@
-## Get token based in user credentials
+# Get token based in user credentials
 
 **/api/auth/login**
 ----
