@@ -1,9 +1,6 @@
 # The Helpdezk API Manual
 
-**Helpdezk Versions: 1.6**
-
-_For the IPT user manual corresponding to version 2.3.2, please go [[here|IPTUserManualv23.wiki]]._
-
+**Helpdezk Versions: 1.6 or higher
 
 # Table of Contents
 + [[Introduction|API.wiki#introduction]]
