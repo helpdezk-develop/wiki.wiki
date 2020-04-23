@@ -5,7 +5,8 @@
 # Table of Contents
 + [[Introduction|API.wiki#introduction]]
   + [[Getting authorization|API.wiki.wiki#getting-authorization]]
-  + [[How to Use this Manual|IPT2ManualNotes.wiki#how-to-use-this-manual]]
+  + [[Getting User Information|API.wiki.wiki#user-information]]
+
 
 ---
 
