@@ -1,6 +1,6 @@
 + [[API Manual|API.wiki]]
   + [[Table of Contents|API.wiki#table-of-contents]]
-  + [[Getting Started Guide|IPT2ManualNotes.wiki#getting-started-guide]]
+  + [[Getting authorization|API.wiki.wiki#getting-authorization]]
   + [[Quick Reference Guide|IPT2ManualNotes.wiki#quick-reference-guide]]
   + [[Manage Resources Menu|IPT2ManualManageResources.wiki]]
   + [[Administration Menu|IPT2ManualAdministration.wiki]]
