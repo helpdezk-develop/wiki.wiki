@@ -35,6 +35,8 @@
     name | User name  | string
     license | License (if used)  | string
 
+    Example:
+
     ```json
     {
     "result": {
@@ -59,6 +61,7 @@
         }
     }
     ```
+
     Example:
 
     ```json5
