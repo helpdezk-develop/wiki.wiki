@@ -4,7 +4,7 @@
 
 # Table of Contents
 + [[Introduction|API.wiki#introduction]]
-  + [[About the GBIF Integrated Publishing Toolkit|IPT2ManualNotes.wiki#about-the-gbif-integrated-publishing-toolkit]]
+  + [[Getting authorization|API.wiki.wiki#getting-authorization]]
   + [[How to Use this Manual|IPT2ManualNotes.wiki#how-to-use-this-manual]]
 
 ---
