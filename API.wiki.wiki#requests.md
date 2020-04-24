@@ -57,32 +57,32 @@
     Example:
 
     ```json
-{
-  "result": {
-    "rows": {
-      "page": "1",
-      "total_pages": 571,
-      "records_per_page": "2",
-      "total_records": "1141",
-      "records": [
-        {
-          "code_request": "202004000006",
-          "entry_date": "2020-04-22 10:30:00",
-          "subject": "EXCLUIR PROF DUANE",
-          "expire_date": "04/24/2020 10:30 AM",
-          "in_charge": "Roger Garcia Mendes"
-        },
-        {
-          "code_request": "202004000002",
-          "entry_date": "2020-04-08 11:35:00",
-          "subject": "EXCLUSÃƒO PROFESSOR LUCIANO",
-          "expire_date": "04/10/2020 11:35 AM",
-          "in_charge": "Roger Garcia Mendes"
+    {
+      "result": {
+        "rows": {
+          "page": "1",
+          "total_pages": 571,
+          "records_per_page": "2",
+          "total_records": "1141",
+          "records": [
+            {
+              "code_request": "202004000006",
+              "entry_date": "2020-04-22 10:30:00",
+              "subject": "Make menu config.",
+              "expire_date": "04/24/2020 10:30 AM",
+              "in_charge": "Roger Garcia Mendes"
+            },
+            {
+              "code_request": "202004000002",
+              "entry_date": "2020-04-08 11:35:00",
+              "subject": "Printer network error.",
+              "expire_date": "04/10/2020 11:35 AM",
+              "in_charge": "Roger Garcia Mendes"
+            }
+          ]
         }
-      ]
+      }
     }
-  }
-}
     ```
     
 
@@ -103,7 +103,7 @@
     ```json5
     {
         "result": {
-            "error": "Invalid token, user not loged."
+            "error": "Invalid stautus Id."
         }
     }
     ```
