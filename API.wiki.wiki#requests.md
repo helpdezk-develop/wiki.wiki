@@ -1,12 +1,12 @@
-# Get user information
+# Get all requests 
 
-**/api/user/info**
+**/api/user/requests**
 ----
-  Returns user information.
+  Returns all uer's requests.
 
 * **URL**
 
-  http://helpdezk_url/api/user/info
+  http://helpdezk_url/api/user/requests
 
 * **Method:**
 
@@ -19,6 +19,17 @@
     Param | Description| Type
     ------------ | ------------- | --------
     token | Authentication token  | string
+
+    **Optional:**
+
+    Param | Description| Type
+    ------------ | ------------- | --------
+    token | Authentication token  | string
+    idStatus | Request Status ["ALL" to all status] | string
+    page | Page Number  | string
+    sortName | Name to sort  | string
+    sortOrder | Order to sort [ASC or DESC]  | string
+    limit | Page limit  | int
 
 * **Data Params**
 
