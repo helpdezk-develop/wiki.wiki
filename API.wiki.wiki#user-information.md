@@ -30,8 +30,7 @@
     **Content:** 
     Param | Description| Type
     ------------ | ------------- | --------
-    token| Authorization token  | string
-    id| User id  | int
+    id| User ID  | int
     name | User name | string
     email | User email| string
     Status | Active or Inactive | String
