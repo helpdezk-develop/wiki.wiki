@@ -2,7 +2,7 @@
 
 **/api/user/requests**
 ----
-  Returns all uer's requests.
+  Returns all user's requests.
 
 * **URL**
 
@@ -41,18 +41,17 @@
     **Content:** 
     Param | Description| Type
     ------------ | ------------- | --------
-    token| Authorization token  | string
-    id| User id  | int
-    name | User name | string
-    email | User email| string
-    Status | Active or Inactive | String
-    phone_number |  User phone number | string
-    cel_phone| User cell phone | string
-    company | User´s company | string
-    city | City | string
-    state | State | string
-    state_abbr | State abbreviation | string
-    country| Country  | string
+    page| Page number  | int
+    total_pages| Total pages in query  | int
+    records_per_page| Records per page | int
+    total_records| Total records in query| int
+    records| Object containing requests | Object
+    code_request|  Request ID | int
+    entry_date| Registration date | date
+    subject| Request Subject | string
+    expire_date| Deadline for attendance| date
+    in_charge| Responsible attendant or group| string
+    
 
     Example:
 
